@@ -5,43 +5,239 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chính sách Bảo mật — Thống Kê Xổ Số</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 32px auto; padding: 0 20px; line-height: 1.65; color: #1e293b; }
-    h1, h2 { color: #0f172a; }
-    .box { background: #f8fafc; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 16px 0; }
-    footer { margin-top: 40px; font-size: 13px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 16px; }
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --heading: #0f172a;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+      --warn-bg: #fffbeb;
+      --warn-border: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.7;
+    }
+    .nav {
+      background: #0f172a;
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+    .nav-links a.active,
+    .nav-links a:hover {
+      background: #1d4ed8;
+      color: #fff;
+    }
+    main {
+      max-width: 860px;
+      margin: 28px auto 48px;
+      padding: 0 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 26px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin-top: 0;
+      color: var(--heading);
+      font-size: 26px;
+      line-height: 1.3;
+    }
+    h2 {
+      color: var(--heading);
+      font-size: 18px;
+      margin-top: 28px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .notice-box {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 14.5px;
+    }
+    .info-box {
+      background: #eff6ff;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 14.5px;
+    }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5f9; color: var(--heading); }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <h1>Chính sách Bảo mật &amp; Miễn trừ Trách nhiệm</h1>
-  <p><strong>Ứng dụng:</strong> Thống Kê Xổ Số <br>
-  <strong>Cập nhật lần cuối:</strong> 22/11/2026</p>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">Thống Kê Xổ Số — Pháp lý &amp; Bảo mật</div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Chính sách Bảo mật</a>
+        <a href="disclaimer.html">Miễn trừ Trách nhiệm</a>
+      </nav>
+    </div>
+  </header>
 
-  <div class="box">
-    <strong>Tuyên bố miễn trừ quan trọng:</strong> Ứng dụng Thống Kê Xổ Số là công cụ thống kê, trực quan hóa và nghiên cứu dữ liệu lịch sử độc lập. Ứng dụng <strong>KHÔNG đại diện và KHÔNG liên kết</strong> với bất kỳ Công ty Xổ số Kiến thiết hay cơ quan nhà nước nào. Ứng dụng <strong>KHÔNG cung cấp dịch vụ đặt cược, cá độ, mua bán vé số</strong> hay cam kết dự đoán chính xác kết quả tương lai.
-  </div>
+  <main>
+    <article class="card">
+      <h1>Chính sách Bảo mật (Privacy Policy)</h1>
+      <div class="meta">
+        <strong>Ứng dụng:</strong> Thống Kê Xổ Số (<code>com.quangduc.xoso.analytics</code> — v2.0.0)<br>
+        <strong>Ngày hiệu lực / Cập nhật lần cuối:</strong> 30/12/2026<br>
+        <strong>Email liên hệ:</strong> <a href="mailto:admadmzxz1@gmail.com">admadmzxz1@gmail.com</a>
+      </div>
 
-  <h2>1. Dữ liệu chúng tôi thu thập</h2>
-  <p>Ứng dụng <strong>không yêu cầu đăng ký tài khoản</strong> và chúng tôi <strong>không trực tiếp thu thập hay lưu trữ dữ liệu định danh cá nhân</strong> (không thu thập họ tên, số điện thoại, vị trí GPS, danh bạ hay ảnh).</p>
-  <ul>
-    <li><strong>Dữ liệu lưu cục bộ:</strong> Kết quả thống kê, danh sách theo dõi (Watchlist), ghi chú phân tích, công thức DSL và bản sao lưu SQLite được lưu hoàn toàn trên thiết bị của bạn.</li>
-    <li><strong>Quảng cáo bên thứ ba (Unity Ads):</strong> Phiên bản Miễn phí hiển thị quảng cáo Banner, xen kẽ và video thưởng thông qua nền tảng <strong>Unity Ads (Unity Technologies)</strong>. SDK của Unity Ads có thể thu thập Mã quảng cáo thiết bị (Android Advertising ID), địa chỉ IP và dữ liệu chẩn đoán/tương tác quảng cáo để phân phối quảng cáo phù hợp và chống gian lận. Xem thêm tại <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Chính sách Bảo mật của Unity</a>. Khi người dùng nâng cấp lên gói Pro Tháng, Pro Năm hoặc VIP Vĩnh Viễn, toàn bộ quảng cáo sẽ bị tắt hoàn toàn.</li>
-    <li><strong>Thanh toán trong ứng dụng (In-App Purchases):</strong> Các giao dịch nâng cấp gói Pro / VIP Vĩnh Viễn được xử lý trực tiếp và bảo mật bởi <strong>Google Play Billing</strong>. Chúng tôi không truy cập hay lưu trữ thông tin thẻ ngân hàng hoặc ví điện tử của bạn.</li>
-  </ul>
+      <div class="notice-box">
+        <strong>Tóm tắt minh bạch:</strong> Ứng dụng <strong>Thống Kê Xổ Số</strong> là tiện ích tra cứu kết quả Xổ số Kiến thiết 3 miền, Vietlott (Mega 6/45, Power 6/55), dò vé số, lịch mở thưởng, tính thuế TNCN 10% và thống kê mô tả lịch sử hoàn toàn độc lập. Ứng dụng <strong>không yêu cầu đăng ký tài khoản</strong>, <strong>không bán dữ liệu cá nhân</strong>, không liên kết với Vietlott hay bất kỳ công ty xổ số / cơ quan nhà nước nào, và không cung cấp dịch vụ dự đoán, mua bán vé số hay cá cược. Xem thêm tại <a href="disclaimer.html">Tuyên bố Miễn trừ Trách nhiệm &amp; Điều khoản Sử dụng</a>.
+      </div>
 
-  <h2>2. Nguồn dữ liệu tham khảo</h2>
-  <p>Dữ liệu kết quả xổ số trong ứng dụng được tổng hợp từ các nguồn thông tin công khai (như <code>xskt.com.vn</code> và kho dữ liệu lịch sử công khai) phục vụ mục đích thống kê tham khảo. Người dùng vui lòng đối chiếu với kết quả công bố chính thức từ các Công ty Xổ số Kiến thiết.</p>
+      <h2>1. Dữ liệu chúng tôi KHÔNG thu thập</h2>
+      <p>Chúng tôi tôn trọng tối đa quyền riêng tư của người dùng. Nhà phát triển <strong>KHÔNG yêu cầu tạo tài khoản</strong> và <strong>KHÔNG trực tiếp thu thập, lưu trữ hay chuyển giao</strong> các thông tin nhận dạng cá nhân nhạy cảm sau:</p>
+      <ul>
+        <li>Họ và tên, ngày sinh, số CMND/CCCD, địa chỉ nhà riêng, số điện thoại hoặc email cá nhân.</li>
+        <li>Vị trí GPS chính xác, danh bạ điện thoại, tin nhắn SMS, lịch sử cuộc gọi, micro, camera hay thư viện ảnh/video.</li>
+        <li>Thông tin thẻ tín dụng, tài khoản ngân hàng hoặc mật khẩu ví điện tử.</li>
+        <li>Số định danh phần cứng nhạy cảm như IMEI, IMSI hoặc số serial SIM.</li>
+      </ul>
 
-  <h2>3. Quyền truy cập thiết bị</h2>
-  <p>Ứng dụng sử dụng quyền <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> và <code>AD_ID</code> để đồng bộ dữ liệu kết quả mới, phân phối quảng cáo Unity Ads (ở bản Miễn phí) và kết nối cổng thanh toán Google Play Billing.</p>
+      <h2>2. Dữ liệu được lưu trữ cục bộ trên thiết bị của bạn</h2>
+      <p>Toàn bộ dữ liệu sử dụng ứng dụng được lưu trữ trực tiếp trong bộ nhớ nội bộ trên điện thoại của bạn và <strong>không gửi lên máy chủ riêng của nhà phát triển</strong>:</p>
+      <ul>
+        <li>Cơ sở dữ liệu lịch sử kết quả mở thưởng XSKT 3 miền (SQLite) và Vietlott phục vụ tra cứu, dò vé và thống kê ngoại tuyến.</li>
+        <li>Lịch sử dò vé cá nhân, danh sách số đang quan tâm (Watchlist), tùy chọn giao diện (Sáng/Tối), miền/tỉnh đang chọn và bản sao lưu cục bộ do bạn chủ động tạo.</li>
+        <li>Trạng thái đã đọc và đồng ý Tuyên bố Miễn trừ Trách nhiệm.</li>
+      </ul>
 
-  <h2>4. Quyền của người dùng &amp; Xóa dữ liệu</h2>
-  <p>Vì toàn bộ dữ liệu phân tích lưu cục bộ trên máy, bạn có thể xóa hoàn toàn dữ liệu bất cứ lúc nào bằng cách gỡ cài đặt ứng dụng hoặc xóa dữ liệu ứng dụng trong Cài đặt Android. Bạn có thể đặt lại hoặc tắt cá nhân hóa Mã quảng cáo trong <em>Cài đặt Android → Google → Quảng cáo</em>. Việc hủy gói thuê bao Pro được thực hiện trực tiếp tại <em>Google Play → Thanh toán &amp; gói thuê bao</em>.</p>
+      <h2>3. Dịch vụ bên thứ ba &amp; Mục đích xử lý dữ liệu</h2>
+      <p>Ứng dụng chỉ tích hợp hai dịch vụ chính thức của Google nhằm duy trì vận hành miễn phí và xử lý thanh toán một lần an toàn:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Dịch vụ bên thứ ba</th>
+            <th>Dữ liệu có thể được xử lý tự động bởi SDK</th>
+            <th>Mục đích &amp; Chính sách</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Google AdMob</strong><br>(Google LLC — chỉ bật ở bản Miễn phí)</td>
+            <td>Mã quảng cáo Android (Advertising ID / AAID), địa chỉ IP / vị trí tương đối cấp khu vực, thông tin thiết bị cơ bản, dữ liệu tương tác quảng cáo và báo cáo sự cố/hiệu năng (mã hóa HTTPS khi truyền tải).</td>
+            <td>Hiển thị quảng cáo (Banner, Quảng cáo gốc, Quảng cáo mở ứng dụng, Xen kẽ), đo lường hiệu suất và chống gian lận quảng cáo. Khi người dùng mua gói VIP Vĩnh Viễn, toàn bộ quảng cáo được tắt 100%.<br><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách Bảo mật của Google</a></td>
+          </tr>
+          <tr>
+            <td><strong>Google Play Billing</strong><br>(Google LLC)</td>
+            <td>Mã đơn hàng / mã xác thực giao dịch (Purchase Token) và trạng thái sở hữu gói mua một lần duy nhất (<code>pro_lifetime</code>).</td>
+            <td>Xử lý giao dịch gói <strong>VIP Vĩnh Viễn (mua 1 lần, không gia hạn định kỳ)</strong> an toàn trên hệ thống Google Play. Nhà phát triển không tiếp cận thông tin thẻ hay tài khoản thanh toán của bạn.<br><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener">Thông báo Quyền riêng tư Google Payments</a></td>
+          </tr>
+        </tbody>
+      </table>
 
-  <h2>5. Liên hệ hỗ trợ</h2>
-  <p>Mọi thắc mắc về quyền riêng tư hoặc hỗ trợ kỹ thuật, vui lòng liên hệ qua email: <strong>[admadmzxz1@gmail.com]</strong></p>
+      <h2>4. Bảo mật toàn vẹn ứng dụng &amp; Xác thực giao dịch cục bộ</h2>
+      <p>Để bảo vệ người dùng khỏi các bản cài đặt bị chỉnh sửa hoặc nhân bản trái phép, ứng dụng sử dụng cơ chế tạo <strong>mã băm mật mã một chiều (SHA-256)</strong> hoàn toàn cục bộ trên thiết bị nhằm kiểm tra tính toàn vẹn gói cài đặt và xác thực biên lai Google Play bằng chữ ký số RSA-2048. Mã băm một chiều này không thể dịch ngược ra thông tin cá nhân và không dùng để theo dõi người dùng xuyên ứng dụng.</p>
 
-  <footer>
-    &copy; 2026 Thống Kê Xổ Số — Statistical Data Analysis Tool. All rights reserved.
-  </footer>
+      <h2>5. Quyền truy cập Android được sử dụng</h2>
+      <p>Ứng dụng tuân thủ nguyên tắc tối thiểu quyền truy cập và chỉ yêu cầu 4 quyền cơ bản sau:</p>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Đồng bộ dữ liệu kết quả mở thưởng công khai (XSKT 3 miền &amp; Vietlott), kiểm tra kết nối mạng, xác thực Google Play Billing và tải quảng cáo ở bản Miễn phí.</li>
+        <li><code>com.android.vending.BILLING</code>: Kết nối thanh toán và khôi phục gói VIP Vĩnh Viễn qua Google Play.</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code>: Phục vụ SDK Google AdMob hiển thị quảng cáo hợp lệ trên Android 13+ (chỉ ở bản Miễn phí).</li>
+      </ul>
+
+      <h2>6. Quyền riêng tư đối với trẻ em &amp; Độ tuổi sử dụng</h2>
+      <p>Ứng dụng <strong>không hướng đến trẻ em dưới 18 tuổi</strong>. Chúng tôi không cố ý thu thập bất kỳ dữ liệu cá nhân nào từ người dùng dưới 18 tuổi. Nếu phụ huynh hoặc người giám hộ phát hiện trẻ vị thành niên sử dụng ứng dụng, vui lòng gỡ cài đặt ứng dụng hoặc liên hệ với chúng tôi qua email để được hỗ trợ kịp thời.</p>
+
+      <h2>7. Quyền của người dùng &amp; Xóa dữ liệu</h2>
+      <ul>
+        <li><strong>Xóa toàn bộ dữ liệu cục bộ:</strong> Bạn có thể xóa vĩnh viễn toàn bộ dữ liệu tra cứu, lịch sử dò vé, Watchlist và cài đặt bất cứ lúc nào bằng cách vào <em>Cài đặt Android → Ứng dụng → Thống Kê Xổ Số → Lưu trữ → Xóa dữ liệu</em> hoặc gỡ cài đặt ứng dụng.</li>
+        <li><strong>Kiểm soát cá nhân hóa quảng cáo:</strong> Bạn có thể đặt lại hoặc xóa Mã quảng cáo Android (AAID) trong <em>Cài đặt Android → Google → Quảng cáo</em>.</li>
+        <li><strong>Khôi phục giao dịch mua 1 lần:</strong> Gói VIP Vĩnh Viễn gắn với tài khoản Google Play của bạn và có thể khôi phục miễn phí bất cứ lúc nào trên thiết bị chính chủ qua nút <em>Khôi phục giao dịch</em> trong ứng dụng (không phát sinh phí gia hạn định kỳ).</li>
+      </ul>
+
+      <h2>8. Cập nhật chính sách &amp; Thông tin liên hệ</h2>
+      <p>Chính sách Bảo mật này có thể được cập nhật để phản ánh thay đổi về tính năng hoặc yêu cầu pháp lý mới. Phiên bản mới nhất sẽ luôn được công bố tại trang này kèm ngày cập nhật rõ ràng.</p>
+      <p>Mọi câu hỏi về quyền riêng tư, yêu cầu hỗ trợ kỹ thuật hoặc phản hồi pháp lý, vui lòng liên hệ:<br>
+      <strong>Email:</strong> <a href="mailto:admadmzxz1@gmail.com">admadmzxz1@gmail.com</a></p>
+
+      <div class="info-box">
+        <strong>English Summary (for Google Play Review):</strong> <em>Thống Kê Xổ Số</em> (<code>com.quangduc.xoso.analytics</code>) is an independent lottery results lookup, official ticket checker (3-region XSKT &amp; Vietlott Mega 6/45, Power 6/55), draw schedule, 10% personal income tax calculator, and descriptive statistics utility with no account registration, no government or Vietlott affiliation, no prediction/forecasting tools, and no gambling or real-money wagering features. All preferences, ticket check history, watchlists, and local SQLite data stay strictly on-device. The free version integrates Google AdMob (encrypted in transit), and the single optional one-time Lifetime VIP upgrade (<code>pro_lifetime</code>, no auto-renewing subscriptions) is processed exclusively via Google Play Billing. Users can erase all local data at any time by clearing app storage or uninstalling the app. Contact: <a href="mailto:admadmzxz1@gmail.com">admadmzxz1@gmail.com</a>.
+      </div>
+
+      <footer>
+        &copy; 2026 Thống Kê Xổ Số — Independent Lottery Results &amp; Utility App. • <a href="disclaimer.html">Tuyên bố Miễn trừ Trách nhiệm &amp; Điều khoản Sử dụng</a>
+      </footer>
+    </article>
+  </main>
 </body>
 </html>
